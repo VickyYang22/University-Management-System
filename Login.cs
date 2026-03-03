@@ -18,7 +18,7 @@ namespace University_Management_System_2
         {
             InitializeComponent();
         }
-        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\HP\OneDrive\University Management System 2\UniversityDataBase.mdf;Integrated Security=True");
+        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\UniversityDataBase.mdf;Integrated Security=True");
 
 
         private void LoginBtn_Click(object sender, EventArgs e)
@@ -62,7 +62,7 @@ namespace University_Management_System_2
 
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            Process.Start("https://rizankhan.me");
+            Process.Start("https://vickyyang.la");
         }
 
         private void MinimizeBtn_Click(object sender, EventArgs e)

@@ -16,7 +16,7 @@ namespace University_Management_System_2
         {
             InitializeComponent();
         }
-        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\HP\OneDrive\University Management System 2\UniversityDataBase.mdf;Integrated Security=True");
+        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\UniversityDataBase.mdf;Integrated Security=True");
 
         private void pictureBox12_Click(object sender, EventArgs e)
         {

@@ -496,7 +496,7 @@ namespace University_Management_System_2
             this.bunifuLabel1.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.bunifuLabel1.Size = new System.Drawing.Size(229, 29);
             this.bunifuLabel1.TabIndex = 5;
-            this.bunifuLabel1.Text = "Bahria University";
+            this.bunifuLabel1.Text = "National University of Laos";
             this.bunifuLabel1.TextAlignment = System.Drawing.ContentAlignment.TopCenter;
             this.bunifuLabel1.TextFormat = Bunifu.UI.WinForms.BunifuLabel.TextFormattingOptions.Default;
             // 

@@ -19,7 +19,7 @@ namespace University_Management_System_2
             Display();
         }
 
-        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\HP\OneDrive\University Management System 2\UniversityDataBase.mdf;Integrated Security=True");
+        SqlConnection Connection = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\UniversityDataBase.mdf;Integrated Security=True");
         int Key = 0;
         private void Display()
         {
@@ -221,6 +221,11 @@ namespace University_Management_System_2
             Home home = new Home();
             this.Hide();
             home.Show();
+        }
+
+        private void bunifuLabel1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

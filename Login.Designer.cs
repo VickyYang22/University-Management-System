@@ -40,6 +40,8 @@ namespace University_Management_System_2
             this.bunifuLabel10 = new Bunifu.UI.WinForms.BunifuLabel();
             this.bunifuLabel1 = new Bunifu.UI.WinForms.BunifuLabel();
             this.bunifuPanel2 = new Bunifu.UI.WinForms.BunifuPanel();
+            this.linkLabel2 = new System.Windows.Forms.LinkLabel();
+            this.guna2Panel4 = new Guna.UI2.WinForms.Guna2Panel();
             this.guna2CirclePictureBox3 = new Guna.UI2.WinForms.Guna2CirclePictureBox();
             this.guna2CirclePictureBox2 = new Guna.UI2.WinForms.Guna2CirclePictureBox();
             this.guna2CirclePictureBox1 = new Guna.UI2.WinForms.Guna2CirclePictureBox();
@@ -47,6 +49,7 @@ namespace University_Management_System_2
             this.CloseBtn = new Guna.UI2.WinForms.Guna2TileButton();
             this.guna2PictureBox3 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.linkLabel1 = new System.Windows.Forms.LinkLabel();
+            this.bunifuLabel9 = new Bunifu.UI.WinForms.BunifuLabel();
             this.bunifuLabel6 = new Bunifu.UI.WinForms.BunifuLabel();
             this.bunifuLabel8 = new Bunifu.UI.WinForms.BunifuLabel();
             this.bunifuLabel7 = new Bunifu.UI.WinForms.BunifuLabel();
@@ -57,9 +60,6 @@ namespace University_Management_System_2
             this.UserNameTb = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.bunifuElipse1 = new Bunifu.Framework.UI.BunifuElipse(this.components);
-            this.guna2Panel4 = new Guna.UI2.WinForms.Guna2Panel();
-            this.bunifuLabel9 = new Bunifu.UI.WinForms.BunifuLabel();
-            this.linkLabel2 = new System.Windows.Forms.LinkLabel();
             this.bunifuDragControl1 = new Bunifu.Framework.UI.BunifuDragControl(this.components);
             this.bunifuPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
@@ -89,9 +89,10 @@ namespace University_Management_System_2
             this.bunifuPanel1.Controls.Add(this.bunifuLabel10);
             this.bunifuPanel1.Dock = System.Windows.Forms.DockStyle.Left;
             this.bunifuPanel1.Location = new System.Drawing.Point(0, 0);
+            this.bunifuPanel1.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuPanel1.Name = "bunifuPanel1";
             this.bunifuPanel1.ShowBorders = false;
-            this.bunifuPanel1.Size = new System.Drawing.Size(300, 530);
+            this.bunifuPanel1.Size = new System.Drawing.Size(400, 652);
             this.bunifuPanel1.TabIndex = 0;
             // 
             // bunifuLabel5
@@ -101,12 +102,13 @@ namespace University_Management_System_2
             this.bunifuLabel5.CursorType = null;
             this.bunifuLabel5.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel5.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel5.Location = new System.Drawing.Point(66, 471);
+            this.bunifuLabel5.Location = new System.Drawing.Point(94, 580);
+            this.bunifuLabel5.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel5.Name = "bunifuLabel5";
             this.bunifuLabel5.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel5.Size = new System.Drawing.Size(111, 21);
+            this.bunifuLabel5.Size = new System.Drawing.Size(127, 23);
             this.bunifuLabel5.TabIndex = 1;
-            this.bunifuLabel5.Text = "Rizwan Akram";
+            this.bunifuLabel5.Text = "VICKY YANG";
             this.bunifuLabel5.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
             this.bunifuLabel5.TextFormat = Bunifu.UI.WinForms.BunifuLabel.TextFormattingOptions.Default;
             // 
@@ -117,10 +119,11 @@ namespace University_Management_System_2
             this.bunifuLabel4.CursorType = null;
             this.bunifuLabel4.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel4.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel4.Location = new System.Drawing.Point(76, 446);
+            this.bunifuLabel4.Location = new System.Drawing.Point(101, 549);
+            this.bunifuLabel4.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel4.Name = "bunifuLabel4";
             this.bunifuLabel4.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel4.Size = new System.Drawing.Size(91, 19);
+            this.bunifuLabel4.Size = new System.Drawing.Size(118, 23);
             this.bunifuLabel4.TabIndex = 1;
             this.bunifuLabel4.Text = "Develep By:";
             this.bunifuLabel4.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -133,10 +136,11 @@ namespace University_Management_System_2
             this.bunifuLabel3.CursorType = null;
             this.bunifuLabel3.Font = new System.Drawing.Font("Century Gothic", 17.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel3.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel3.Location = new System.Drawing.Point(93, 242);
+            this.bunifuLabel3.Location = new System.Drawing.Point(124, 298);
+            this.bunifuLabel3.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel3.Name = "bunifuLabel3";
             this.bunifuLabel3.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel3.Size = new System.Drawing.Size(78, 27);
+            this.bunifuLabel3.Size = new System.Drawing.Size(97, 36);
             this.bunifuLabel3.TabIndex = 1;
             this.bunifuLabel3.Text = "System";
             this.bunifuLabel3.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -149,10 +153,11 @@ namespace University_Management_System_2
             this.bunifuLabel2.CursorType = null;
             this.bunifuLabel2.Font = new System.Drawing.Font("Century Gothic", 17.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel2.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel2.Location = new System.Drawing.Point(14, 212);
+            this.bunifuLabel2.Location = new System.Drawing.Point(19, 261);
+            this.bunifuLabel2.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel2.Name = "bunifuLabel2";
             this.bunifuLabel2.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel2.Size = new System.Drawing.Size(273, 27);
+            this.bunifuLabel2.Size = new System.Drawing.Size(342, 36);
             this.bunifuLabel2.TabIndex = 1;
             this.bunifuLabel2.Text = "University Management";
             this.bunifuLabel2.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -162,10 +167,11 @@ namespace University_Management_System_2
             // 
             this.guna2PictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(214)))), ((int)(((byte)(223)))));
             this.guna2PictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox1.Image")));
-            this.guna2PictureBox1.Location = new System.Drawing.Point(76, 36);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(101, 44);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
             this.guna2PictureBox1.ShadowDecoration.Parent = this.guna2PictureBox1;
-            this.guna2PictureBox1.Size = new System.Drawing.Size(134, 120);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(179, 148);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox1.TabIndex = 0;
             this.guna2PictureBox1.TabStop = false;
@@ -178,10 +184,11 @@ namespace University_Management_System_2
             this.bunifuLabel10.CursorType = System.Windows.Forms.Cursors.Default;
             this.bunifuLabel10.Font = new System.Drawing.Font("Century Gothic", 17.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel10.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel10.Location = new System.Drawing.Point(49, 182);
+            this.bunifuLabel10.Location = new System.Drawing.Point(65, 224);
+            this.bunifuLabel10.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel10.Name = "bunifuLabel10";
             this.bunifuLabel10.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel10.Size = new System.Drawing.Size(189, 27);
+            this.bunifuLabel10.Size = new System.Drawing.Size(235, 36);
             this.bunifuLabel10.TabIndex = 1;
             this.bunifuLabel10.Text = "Welcome To The";
             this.bunifuLabel10.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -195,10 +202,11 @@ namespace University_Management_System_2
             this.bunifuLabel1.CursorType = System.Windows.Forms.Cursors.Default;
             this.bunifuLabel1.Font = new System.Drawing.Font("Century Gothic", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel1.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bunifuLabel1.Location = new System.Drawing.Point(5, 108);
+            this.bunifuLabel1.Location = new System.Drawing.Point(7, 133);
+            this.bunifuLabel1.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel1.Name = "bunifuLabel1";
             this.bunifuLabel1.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel1.Size = new System.Drawing.Size(291, 33);
+            this.bunifuLabel1.Size = new System.Drawing.Size(367, 40);
             this.bunifuLabel1.TabIndex = 1;
             this.bunifuLabel1.Text = "Login To Your Account";
             this.bunifuLabel1.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -231,21 +239,48 @@ namespace University_Management_System_2
             this.bunifuPanel2.Controls.Add(this.bunifuLabel1);
             this.bunifuPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.bunifuPanel2.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuPanel2.Location = new System.Drawing.Point(300, 0);
+            this.bunifuPanel2.Location = new System.Drawing.Point(400, 0);
+            this.bunifuPanel2.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuPanel2.Name = "bunifuPanel2";
             this.bunifuPanel2.ShowBorders = false;
-            this.bunifuPanel2.Size = new System.Drawing.Size(450, 530);
+            this.bunifuPanel2.Size = new System.Drawing.Size(600, 652);
             this.bunifuPanel2.TabIndex = 1;
+            // 
+            // linkLabel2
+            // 
+            this.linkLabel2.AutoSize = true;
+            this.linkLabel2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.linkLabel2.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.linkLabel2.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(214)))), ((int)(((byte)(223)))));
+            this.linkLabel2.Location = new System.Drawing.Point(305, 463);
+            this.linkLabel2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.linkLabel2.Name = "linkLabel2";
+            this.linkLabel2.Size = new System.Drawing.Size(165, 19);
+            this.linkLabel2.TabIndex = 93;
+            this.linkLabel2.TabStop = true;
+            this.linkLabel2.Text = "Create an Account";
+            this.linkLabel2.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel2_LinkClicked);
+            // 
+            // guna2Panel4
+            // 
+            this.guna2Panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(85)))), ((int)(((byte)(230)))), ((int)(((byte)(193)))));
+            this.guna2Panel4.BorderRadius = 1;
+            this.guna2Panel4.Location = new System.Drawing.Point(8, 177);
+            this.guna2Panel4.Margin = new System.Windows.Forms.Padding(4);
+            this.guna2Panel4.Name = "guna2Panel4";
+            this.guna2Panel4.ShadowDecoration.Parent = this.guna2Panel4;
+            this.guna2Panel4.Size = new System.Drawing.Size(80, 6);
+            this.guna2Panel4.TabIndex = 92;
             // 
             // guna2CirclePictureBox3
             // 
             this.guna2CirclePictureBox3.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.guna2CirclePictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox3.Image")));
-            this.guna2CirclePictureBox3.Location = new System.Drawing.Point(267, 484);
+            this.guna2CirclePictureBox3.Location = new System.Drawing.Point(356, 596);
+            this.guna2CirclePictureBox3.Margin = new System.Windows.Forms.Padding(4);
             this.guna2CirclePictureBox3.Name = "guna2CirclePictureBox3";
             this.guna2CirclePictureBox3.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox3.ShadowDecoration.Parent = this.guna2CirclePictureBox3;
-            this.guna2CirclePictureBox3.Size = new System.Drawing.Size(39, 34);
+            this.guna2CirclePictureBox3.Size = new System.Drawing.Size(52, 42);
             this.guna2CirclePictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2CirclePictureBox3.TabIndex = 89;
             this.guna2CirclePictureBox3.TabStop = false;
@@ -254,12 +289,12 @@ namespace University_Management_System_2
             // guna2CirclePictureBox2
             // 
             this.guna2CirclePictureBox2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.guna2CirclePictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox2.Image")));
-            this.guna2CirclePictureBox2.Location = new System.Drawing.Point(203, 484);
+            this.guna2CirclePictureBox2.Location = new System.Drawing.Point(271, 596);
+            this.guna2CirclePictureBox2.Margin = new System.Windows.Forms.Padding(4);
             this.guna2CirclePictureBox2.Name = "guna2CirclePictureBox2";
             this.guna2CirclePictureBox2.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox2.ShadowDecoration.Parent = this.guna2CirclePictureBox2;
-            this.guna2CirclePictureBox2.Size = new System.Drawing.Size(39, 34);
+            this.guna2CirclePictureBox2.Size = new System.Drawing.Size(52, 42);
             this.guna2CirclePictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2CirclePictureBox2.TabIndex = 89;
             this.guna2CirclePictureBox2.TabStop = false;
@@ -268,12 +303,12 @@ namespace University_Management_System_2
             // guna2CirclePictureBox1
             // 
             this.guna2CirclePictureBox1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.guna2CirclePictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox1.Image")));
-            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(139, 484);
+            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(185, 596);
+            this.guna2CirclePictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
             this.guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox1.ShadowDecoration.Parent = this.guna2CirclePictureBox1;
-            this.guna2CirclePictureBox1.Size = new System.Drawing.Size(39, 34);
+            this.guna2CirclePictureBox1.Size = new System.Drawing.Size(52, 42);
             this.guna2CirclePictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2CirclePictureBox1.TabIndex = 89;
             this.guna2CirclePictureBox1.TabStop = false;
@@ -289,9 +324,10 @@ namespace University_Management_System_2
             this.ShowPass.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ShowPass.Font = new System.Drawing.Font("Century Gothic", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ShowPass.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.ShowPass.Location = new System.Drawing.Point(288, 293);
+            this.ShowPass.Location = new System.Drawing.Point(384, 361);
+            this.ShowPass.Margin = new System.Windows.Forms.Padding(4);
             this.ShowPass.Name = "ShowPass";
-            this.ShowPass.Size = new System.Drawing.Size(142, 24);
+            this.ShowPass.Size = new System.Drawing.Size(171, 26);
             this.ShowPass.TabIndex = 88;
             this.ShowPass.Text = "Show Password";
             this.ShowPass.UncheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(85)))), ((int)(((byte)(230)))), ((int)(((byte)(193)))));
@@ -313,10 +349,11 @@ namespace University_Management_System_2
             this.CloseBtn.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(214)))), ((int)(((byte)(223)))));
             this.CloseBtn.HoverState.ForeColor = System.Drawing.Color.DarkSlateGray;
             this.CloseBtn.HoverState.Parent = this.CloseBtn;
-            this.CloseBtn.Location = new System.Drawing.Point(414, 5);
+            this.CloseBtn.Location = new System.Drawing.Point(552, 6);
+            this.CloseBtn.Margin = new System.Windows.Forms.Padding(4);
             this.CloseBtn.Name = "CloseBtn";
             this.CloseBtn.ShadowDecoration.Parent = this.CloseBtn;
-            this.CloseBtn.Size = new System.Drawing.Size(30, 30);
+            this.CloseBtn.Size = new System.Drawing.Size(40, 37);
             this.CloseBtn.TabIndex = 87;
             this.CloseBtn.Text = "X";
             this.CloseBtn.Click += new System.EventHandler(this.CloseBtn_Click_1);
@@ -324,10 +361,11 @@ namespace University_Management_System_2
             // guna2PictureBox3
             // 
             this.guna2PictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox3.Image")));
-            this.guna2PictureBox3.Location = new System.Drawing.Point(5, 242);
+            this.guna2PictureBox3.Location = new System.Drawing.Point(7, 298);
+            this.guna2PictureBox3.Margin = new System.Windows.Forms.Padding(4);
             this.guna2PictureBox3.Name = "guna2PictureBox3";
             this.guna2PictureBox3.ShadowDecoration.Parent = this.guna2PictureBox3;
-            this.guna2PictureBox3.Size = new System.Drawing.Size(38, 42);
+            this.guna2PictureBox3.Size = new System.Drawing.Size(51, 52);
             this.guna2PictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox3.TabIndex = 3;
             this.guna2PictureBox3.TabStop = false;
@@ -338,13 +376,31 @@ namespace University_Management_System_2
             this.linkLabel1.Cursor = System.Windows.Forms.Cursors.Hand;
             this.linkLabel1.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.linkLabel1.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(214)))), ((int)(((byte)(223)))));
-            this.linkLabel1.Location = new System.Drawing.Point(150, 460);
+            this.linkLabel1.Location = new System.Drawing.Point(200, 566);
+            this.linkLabel1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.linkLabel1.Name = "linkLabel1";
-            this.linkLabel1.Size = new System.Drawing.Size(183, 17);
+            this.linkLabel1.Size = new System.Drawing.Size(222, 21);
             this.linkLabel1.TabIndex = 4;
             this.linkLabel1.TabStop = true;
-            this.linkLabel1.Text = "https://www.rizankhan.me";
+            this.linkLabel1.Text = "https://www.vickyyang.la";
             this.linkLabel1.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
+            // 
+            // bunifuLabel9
+            // 
+            this.bunifuLabel9.AllowParentOverrides = false;
+            this.bunifuLabel9.AutoEllipsis = false;
+            this.bunifuLabel9.CursorType = null;
+            this.bunifuLabel9.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bunifuLabel9.ForeColor = System.Drawing.Color.DarkGray;
+            this.bunifuLabel9.Location = new System.Drawing.Point(139, 463);
+            this.bunifuLabel9.Margin = new System.Windows.Forms.Padding(4);
+            this.bunifuLabel9.Name = "bunifuLabel9";
+            this.bunifuLabel9.RightToLeft = System.Windows.Forms.RightToLeft.No;
+            this.bunifuLabel9.Size = new System.Drawing.Size(142, 19);
+            this.bunifuLabel9.TabIndex = 1;
+            this.bunifuLabel9.Text = "Not registered yet? ";
+            this.bunifuLabel9.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
+            this.bunifuLabel9.TextFormat = Bunifu.UI.WinForms.BunifuLabel.TextFormattingOptions.Default;
             // 
             // bunifuLabel6
             // 
@@ -353,10 +409,11 @@ namespace University_Management_System_2
             this.bunifuLabel6.CursorType = null;
             this.bunifuLabel6.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel6.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuLabel6.Location = new System.Drawing.Point(209, 416);
+            this.bunifuLabel6.Location = new System.Drawing.Point(279, 512);
+            this.bunifuLabel6.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel6.Name = "bunifuLabel6";
             this.bunifuLabel6.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel6.Size = new System.Drawing.Size(54, 16);
+            this.bunifuLabel6.Size = new System.Drawing.Size(63, 19);
             this.bunifuLabel6.TabIndex = 1;
             this.bunifuLabel6.Text = "Support:";
             this.bunifuLabel6.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -369,10 +426,11 @@ namespace University_Management_System_2
             this.bunifuLabel8.CursorType = null;
             this.bunifuLabel8.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel8.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuLabel8.Location = new System.Drawing.Point(69, 461);
+            this.bunifuLabel8.Location = new System.Drawing.Point(92, 567);
+            this.bunifuLabel8.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel8.Name = "bunifuLabel8";
             this.bunifuLabel8.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel8.Size = new System.Drawing.Size(76, 17);
+            this.bunifuLabel8.Size = new System.Drawing.Size(93, 21);
             this.bunifuLabel8.TabIndex = 1;
             this.bunifuLabel8.Text = "Contact Us:";
             this.bunifuLabel8.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -385,10 +443,11 @@ namespace University_Management_System_2
             this.bunifuLabel7.CursorType = null;
             this.bunifuLabel7.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bunifuLabel7.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuLabel7.Location = new System.Drawing.Point(69, 438);
+            this.bunifuLabel7.Location = new System.Drawing.Point(92, 539);
+            this.bunifuLabel7.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel7.Name = "bunifuLabel7";
             this.bunifuLabel7.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel7.Size = new System.Drawing.Size(328, 17);
+            this.bunifuLabel7.Size = new System.Drawing.Size(396, 21);
             this.bunifuLabel7.TabIndex = 1;
             this.bunifuLabel7.Text = "To obtain access this App or any questions about it";
             this.bunifuLabel7.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
@@ -397,10 +456,11 @@ namespace University_Management_System_2
             // guna2Panel1
             // 
             this.guna2Panel1.Controls.Add(this.PasswordTb);
-            this.guna2Panel1.Location = new System.Drawing.Point(-1, 237);
+            this.guna2Panel1.Location = new System.Drawing.Point(-1, 292);
+            this.guna2Panel1.Margin = new System.Windows.Forms.Padding(4);
             this.guna2Panel1.Name = "guna2Panel1";
             this.guna2Panel1.ShadowDecoration.Parent = this.guna2Panel1;
-            this.guna2Panel1.Size = new System.Drawing.Size(450, 51);
+            this.guna2Panel1.Size = new System.Drawing.Size(600, 63);
             this.guna2Panel1.TabIndex = 2;
             // 
             // PasswordTb
@@ -418,14 +478,14 @@ namespace University_Management_System_2
             this.PasswordTb.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.PasswordTb.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(105)))), ((int)(((byte)(181)))), ((int)(((byte)(255)))));
             this.PasswordTb.HoverState.Parent = this.PasswordTb;
-            this.PasswordTb.Location = new System.Drawing.Point(53, 4);
-            this.PasswordTb.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.PasswordTb.Location = new System.Drawing.Point(71, 5);
+            this.PasswordTb.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
             this.PasswordTb.Name = "PasswordTb";
             this.PasswordTb.PasswordChar = '\0';
             this.PasswordTb.PlaceholderText = "Password";
             this.PasswordTb.SelectedText = "";
             this.PasswordTb.ShadowDecoration.Parent = this.PasswordTb;
-            this.PasswordTb.Size = new System.Drawing.Size(382, 43);
+            this.PasswordTb.Size = new System.Drawing.Size(509, 53);
             this.PasswordTb.TabIndex = 4;
             this.PasswordTb.UseSystemPasswordChar = true;
             this.PasswordTb.TextChanged += new System.EventHandler(this.PasswordTb_TextChanged);
@@ -440,10 +500,11 @@ namespace University_Management_System_2
             this.LoginBtn.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LoginBtn.ForeColor = System.Drawing.Color.White;
             this.LoginBtn.HoverState.Parent = this.LoginBtn;
-            this.LoginBtn.Location = new System.Drawing.Point(52, 327);
+            this.LoginBtn.Location = new System.Drawing.Point(69, 402);
+            this.LoginBtn.Margin = new System.Windows.Forms.Padding(4);
             this.LoginBtn.Name = "LoginBtn";
             this.LoginBtn.ShadowDecoration.Parent = this.LoginBtn;
-            this.LoginBtn.Size = new System.Drawing.Size(382, 43);
+            this.LoginBtn.Size = new System.Drawing.Size(509, 53);
             this.LoginBtn.TabIndex = 3;
             this.LoginBtn.Text = "Login";
             this.LoginBtn.Click += new System.EventHandler(this.LoginBtn_Click);
@@ -452,10 +513,11 @@ namespace University_Management_System_2
             // 
             this.guna2Panel2.Controls.Add(this.UserNameTb);
             this.guna2Panel2.Controls.Add(this.guna2PictureBox2);
-            this.guna2Panel2.Location = new System.Drawing.Point(-1, 172);
+            this.guna2Panel2.Location = new System.Drawing.Point(-1, 212);
+            this.guna2Panel2.Margin = new System.Windows.Forms.Padding(4);
             this.guna2Panel2.Name = "guna2Panel2";
             this.guna2Panel2.ShadowDecoration.Parent = this.guna2Panel2;
-            this.guna2Panel2.Size = new System.Drawing.Size(450, 51);
+            this.guna2Panel2.Size = new System.Drawing.Size(600, 63);
             this.guna2Panel2.TabIndex = 2;
             // 
             // UserNameTb
@@ -473,23 +535,24 @@ namespace University_Management_System_2
             this.UserNameTb.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UserNameTb.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(105)))), ((int)(((byte)(181)))), ((int)(((byte)(255)))));
             this.UserNameTb.HoverState.Parent = this.UserNameTb;
-            this.UserNameTb.Location = new System.Drawing.Point(53, 3);
-            this.UserNameTb.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.UserNameTb.Location = new System.Drawing.Point(71, 4);
+            this.UserNameTb.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
             this.UserNameTb.Name = "UserNameTb";
             this.UserNameTb.PasswordChar = '\0';
             this.UserNameTb.PlaceholderText = "User Name";
             this.UserNameTb.SelectedText = "";
             this.UserNameTb.ShadowDecoration.Parent = this.UserNameTb;
-            this.UserNameTb.Size = new System.Drawing.Size(382, 43);
+            this.UserNameTb.Size = new System.Drawing.Size(509, 53);
             this.UserNameTb.TabIndex = 4;
             // 
             // guna2PictureBox2
             // 
             this.guna2PictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox2.Image")));
-            this.guna2PictureBox2.Location = new System.Drawing.Point(6, 4);
+            this.guna2PictureBox2.Location = new System.Drawing.Point(8, 5);
+            this.guna2PictureBox2.Margin = new System.Windows.Forms.Padding(4);
             this.guna2PictureBox2.Name = "guna2PictureBox2";
             this.guna2PictureBox2.ShadowDecoration.Parent = this.guna2PictureBox2;
-            this.guna2PictureBox2.Size = new System.Drawing.Size(38, 42);
+            this.guna2PictureBox2.Size = new System.Drawing.Size(51, 52);
             this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox2.TabIndex = 3;
             this.guna2PictureBox2.TabStop = false;
@@ -498,46 +561,6 @@ namespace University_Management_System_2
             // 
             this.bunifuElipse1.ElipseRadius = 20;
             this.bunifuElipse1.TargetControl = this;
-            // 
-            // guna2Panel4
-            // 
-            this.guna2Panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(85)))), ((int)(((byte)(230)))), ((int)(((byte)(193)))));
-            this.guna2Panel4.BorderRadius = 1;
-            this.guna2Panel4.Location = new System.Drawing.Point(6, 144);
-            this.guna2Panel4.Name = "guna2Panel4";
-            this.guna2Panel4.ShadowDecoration.Parent = this.guna2Panel4;
-            this.guna2Panel4.Size = new System.Drawing.Size(60, 5);
-            this.guna2Panel4.TabIndex = 92;
-            // 
-            // bunifuLabel9
-            // 
-            this.bunifuLabel9.AllowParentOverrides = false;
-            this.bunifuLabel9.AutoEllipsis = false;
-            this.bunifuLabel9.CursorType = null;
-            this.bunifuLabel9.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bunifuLabel9.ForeColor = System.Drawing.Color.DarkGray;
-            this.bunifuLabel9.Location = new System.Drawing.Point(104, 376);
-            this.bunifuLabel9.Name = "bunifuLabel9";
-            this.bunifuLabel9.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel9.Size = new System.Drawing.Size(123, 16);
-            this.bunifuLabel9.TabIndex = 1;
-            this.bunifuLabel9.Text = "Not registered yet? ";
-            this.bunifuLabel9.TextAlignment = System.Drawing.ContentAlignment.TopLeft;
-            this.bunifuLabel9.TextFormat = Bunifu.UI.WinForms.BunifuLabel.TextFormattingOptions.Default;
-            // 
-            // linkLabel2
-            // 
-            this.linkLabel2.AutoSize = true;
-            this.linkLabel2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.linkLabel2.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.linkLabel2.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(214)))), ((int)(((byte)(223)))));
-            this.linkLabel2.Location = new System.Drawing.Point(229, 376);
-            this.linkLabel2.Name = "linkLabel2";
-            this.linkLabel2.Size = new System.Drawing.Size(131, 16);
-            this.linkLabel2.TabIndex = 93;
-            this.linkLabel2.TabStop = true;
-            this.linkLabel2.Text = "Create an Account";
-            this.linkLabel2.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel2_LinkClicked);
             // 
             // bunifuDragControl1
             // 
@@ -548,13 +571,14 @@ namespace University_Management_System_2
             // 
             // Login
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
-            this.ClientSize = new System.Drawing.Size(750, 530);
+            this.ClientSize = new System.Drawing.Size(1000, 652);
             this.Controls.Add(this.bunifuPanel2);
             this.Controls.Add(this.bunifuPanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Login";

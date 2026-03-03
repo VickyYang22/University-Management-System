@@ -1,5 +1,5 @@
-- 👋 Hi, I’m Rizwan Akram
-- 👨‍🎓 I'm Currently Studying in Bahria University
+- 👋 Hi, I’m VICKY YANG
+- 👨‍🎓 I'm Currently Studying in National University of Laos
 - 👀 I’m interested in learning Cyber Security...
 - 🌱 I’m currently learning C#, Html, JavaScript etc.
 - 💞️ I’m looking to collaborate on C# Projects

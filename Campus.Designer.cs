@@ -108,10 +108,10 @@ namespace University_Management_System_2
             this.DeleteBtn.IdleFillColor = System.Drawing.Color.White;
             this.DeleteBtn.IdleForecolor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
             this.DeleteBtn.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
-            this.DeleteBtn.Location = new System.Drawing.Point(744, 209);
-            this.DeleteBtn.Margin = new System.Windows.Forms.Padding(5);
+            this.DeleteBtn.Location = new System.Drawing.Point(992, 257);
+            this.DeleteBtn.Margin = new System.Windows.Forms.Padding(7, 6, 7, 6);
             this.DeleteBtn.Name = "DeleteBtn";
-            this.DeleteBtn.Size = new System.Drawing.Size(129, 40);
+            this.DeleteBtn.Size = new System.Drawing.Size(172, 49);
             this.DeleteBtn.TabIndex = 73;
             this.DeleteBtn.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.DeleteBtn.Click += new System.EventHandler(this.DeleteBtn_Click);
@@ -134,10 +134,10 @@ namespace University_Management_System_2
             this.EditBtn.IdleFillColor = System.Drawing.Color.White;
             this.EditBtn.IdleForecolor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
             this.EditBtn.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
-            this.EditBtn.Location = new System.Drawing.Point(570, 209);
-            this.EditBtn.Margin = new System.Windows.Forms.Padding(5);
+            this.EditBtn.Location = new System.Drawing.Point(760, 257);
+            this.EditBtn.Margin = new System.Windows.Forms.Padding(7, 6, 7, 6);
             this.EditBtn.Name = "EditBtn";
-            this.EditBtn.Size = new System.Drawing.Size(129, 40);
+            this.EditBtn.Size = new System.Drawing.Size(172, 49);
             this.EditBtn.TabIndex = 72;
             this.EditBtn.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.EditBtn.Click += new System.EventHandler(this.EditBtn_Click);
@@ -160,10 +160,10 @@ namespace University_Management_System_2
             this.SaveBtn.IdleFillColor = System.Drawing.Color.White;
             this.SaveBtn.IdleForecolor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
             this.SaveBtn.IdleLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(188)))), ((int)(((byte)(249)))));
-            this.SaveBtn.Location = new System.Drawing.Point(396, 209);
-            this.SaveBtn.Margin = new System.Windows.Forms.Padding(5);
+            this.SaveBtn.Location = new System.Drawing.Point(528, 257);
+            this.SaveBtn.Margin = new System.Windows.Forms.Padding(7, 6, 7, 6);
             this.SaveBtn.Name = "SaveBtn";
-            this.SaveBtn.Size = new System.Drawing.Size(129, 40);
+            this.SaveBtn.Size = new System.Drawing.Size(172, 49);
             this.SaveBtn.TabIndex = 71;
             this.SaveBtn.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.SaveBtn.Click += new System.EventHandler(this.SaveBtn_Click);
@@ -171,41 +171,46 @@ namespace University_Management_System_2
             // Dir_RankTb
             // 
             this.Dir_RankTb.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Dir_RankTb.Location = new System.Drawing.Point(905, 151);
+            this.Dir_RankTb.Location = new System.Drawing.Point(1207, 186);
+            this.Dir_RankTb.Margin = new System.Windows.Forms.Padding(4);
             this.Dir_RankTb.Name = "Dir_RankTb";
-            this.Dir_RankTb.Size = new System.Drawing.Size(133, 27);
+            this.Dir_RankTb.Size = new System.Drawing.Size(176, 32);
             this.Dir_RankTb.TabIndex = 68;
             // 
             // Camp_DirTb
             // 
             this.Camp_DirTb.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Camp_DirTb.Location = new System.Drawing.Point(546, 151);
+            this.Camp_DirTb.Location = new System.Drawing.Point(728, 186);
+            this.Camp_DirTb.Margin = new System.Windows.Forms.Padding(4);
             this.Camp_DirTb.Name = "Camp_DirTb";
-            this.Camp_DirTb.Size = new System.Drawing.Size(154, 27);
+            this.Camp_DirTb.Size = new System.Drawing.Size(204, 32);
             this.Camp_DirTb.TabIndex = 67;
             // 
             // Camp_NameTb
             // 
             this.Camp_NameTb.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Camp_NameTb.Location = new System.Drawing.Point(257, 151);
+            this.Camp_NameTb.Location = new System.Drawing.Point(343, 186);
+            this.Camp_NameTb.Margin = new System.Windows.Forms.Padding(4);
             this.Camp_NameTb.Name = "Camp_NameTb";
-            this.Camp_NameTb.Size = new System.Drawing.Size(154, 27);
+            this.Camp_NameTb.Size = new System.Drawing.Size(204, 32);
             this.Camp_NameTb.TabIndex = 66;
             // 
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.SystemColors.Control;
-            this.panel2.Location = new System.Drawing.Point(257, 275);
+            this.panel2.Location = new System.Drawing.Point(343, 338);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(781, 5);
+            this.panel2.Size = new System.Drawing.Size(1041, 6);
             this.panel2.TabIndex = 65;
             // 
             // panel3
             // 
             this.panel3.BackColor = System.Drawing.SystemColors.Control;
-            this.panel3.Location = new System.Drawing.Point(102, 564);
+            this.panel3.Location = new System.Drawing.Point(136, 694);
+            this.panel3.Margin = new System.Windows.Forms.Padding(4);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(68, 3);
+            this.panel3.Size = new System.Drawing.Size(91, 4);
             this.panel3.TabIndex = 64;
             // 
             // bunifuLabel2
@@ -214,10 +219,11 @@ namespace University_Management_System_2
             this.bunifuLabel2.AutoEllipsis = false;
             this.bunifuLabel2.CursorType = null;
             this.bunifuLabel2.Font = new System.Drawing.Font("Georgia", 12F, System.Drawing.FontStyle.Italic);
-            this.bunifuLabel2.Location = new System.Drawing.Point(500, 54);
+            this.bunifuLabel2.Location = new System.Drawing.Point(667, 66);
+            this.bunifuLabel2.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel2.Name = "bunifuLabel2";
             this.bunifuLabel2.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel2.Size = new System.Drawing.Size(170, 18);
+            this.bunifuLabel2.Size = new System.Drawing.Size(213, 24);
             this.bunifuLabel2.TabIndex = 63;
             this.bunifuLabel2.Text = "Discovering Knowledge";
             this.bunifuLabel2.TextAlignment = System.Drawing.ContentAlignment.TopCenter;
@@ -229,23 +235,26 @@ namespace University_Management_System_2
             this.bunifuLabel1.AutoEllipsis = false;
             this.bunifuLabel1.CursorType = null;
             this.bunifuLabel1.Font = new System.Drawing.Font("Georgia", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))));
-            this.bunifuLabel1.Location = new System.Drawing.Point(471, 22);
+            this.bunifuLabel1.Location = new System.Drawing.Point(564, 23);
+            this.bunifuLabel1.Margin = new System.Windows.Forms.Padding(4);
             this.bunifuLabel1.Name = "bunifuLabel1";
             this.bunifuLabel1.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.bunifuLabel1.Size = new System.Drawing.Size(229, 29);
+            this.bunifuLabel1.Size = new System.Drawing.Size(438, 35);
             this.bunifuLabel1.TabIndex = 62;
-            this.bunifuLabel1.Text = "Bahria University";
+            this.bunifuLabel1.Text = "National University of Laos";
             this.bunifuLabel1.TextAlignment = System.Drawing.ContentAlignment.TopCenter;
             this.bunifuLabel1.TextFormat = Bunifu.UI.WinForms.BunifuLabel.TextFormattingOptions.Default;
+            this.bunifuLabel1.Click += new System.EventHandler(this.bunifuLabel1_Click);
             // 
             // label12
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(210)))), ((int)(((byte)(211)))));
-            this.label12.Location = new System.Drawing.Point(901, 127);
+            this.label12.Location = new System.Drawing.Point(1201, 156);
+            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(126, 21);
+            this.label12.Size = new System.Drawing.Size(160, 26);
             this.label12.TabIndex = 58;
             this.label12.Text = "Director Rank";
             // 
@@ -254,9 +263,10 @@ namespace University_Management_System_2
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(210)))), ((int)(((byte)(211)))));
-            this.label11.Location = new System.Drawing.Point(542, 127);
+            this.label11.Location = new System.Drawing.Point(723, 156);
+            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(128, 21);
+            this.label11.Size = new System.Drawing.Size(164, 26);
             this.label11.TabIndex = 59;
             this.label11.Text = "Director Name";
             // 
@@ -265,18 +275,20 @@ namespace University_Management_System_2
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(210)))), ((int)(((byte)(211)))));
-            this.label10.Location = new System.Drawing.Point(253, 127);
+            this.label10.Location = new System.Drawing.Point(337, 156);
+            this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(125, 21);
+            this.label10.Size = new System.Drawing.Size(159, 26);
             this.label10.TabIndex = 60;
             this.label10.Text = "Campus Name";
             // 
             // pictureBox10
             // 
             this.pictureBox10.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox10.Image")));
-            this.pictureBox10.Location = new System.Drawing.Point(32, 585);
+            this.pictureBox10.Location = new System.Drawing.Point(43, 720);
+            this.pictureBox10.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox10.Size = new System.Drawing.Size(75, 60);
             this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox10.TabIndex = 48;
             this.pictureBox10.TabStop = false;
@@ -284,9 +296,10 @@ namespace University_Management_System_2
             // pictureBox9
             // 
             this.pictureBox9.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox9.Image")));
-            this.pictureBox9.Location = new System.Drawing.Point(31, 518);
+            this.pictureBox9.Location = new System.Drawing.Point(41, 638);
+            this.pictureBox9.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox9.Size = new System.Drawing.Size(75, 60);
             this.pictureBox9.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox9.TabIndex = 47;
             this.pictureBox9.TabStop = false;
@@ -294,9 +307,10 @@ namespace University_Management_System_2
             // pictureBox8
             // 
             this.pictureBox8.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox8.Image")));
-            this.pictureBox8.Location = new System.Drawing.Point(32, 452);
+            this.pictureBox8.Location = new System.Drawing.Point(43, 556);
+            this.pictureBox8.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox8.Size = new System.Drawing.Size(75, 60);
             this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox8.TabIndex = 46;
             this.pictureBox8.TabStop = false;
@@ -304,9 +318,10 @@ namespace University_Management_System_2
             // pictureBox6
             // 
             this.pictureBox6.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox6.Image")));
-            this.pictureBox6.Location = new System.Drawing.Point(33, 391);
+            this.pictureBox6.Location = new System.Drawing.Point(44, 481);
+            this.pictureBox6.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox6.Size = new System.Drawing.Size(75, 60);
             this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox6.TabIndex = 45;
             this.pictureBox6.TabStop = false;
@@ -314,9 +329,10 @@ namespace University_Management_System_2
             // pictureBox7
             // 
             this.pictureBox7.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox7.Image")));
-            this.pictureBox7.Location = new System.Drawing.Point(33, 330);
+            this.pictureBox7.Location = new System.Drawing.Point(44, 406);
+            this.pictureBox7.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox7.Size = new System.Drawing.Size(75, 60);
             this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox7.TabIndex = 44;
             this.pictureBox7.TabStop = false;
@@ -324,9 +340,10 @@ namespace University_Management_System_2
             // pictureBox5
             // 
             this.pictureBox5.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox5.Image")));
-            this.pictureBox5.Location = new System.Drawing.Point(35, 269);
+            this.pictureBox5.Location = new System.Drawing.Point(47, 331);
+            this.pictureBox5.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox5.Size = new System.Drawing.Size(75, 60);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox5.TabIndex = 43;
             this.pictureBox5.TabStop = false;
@@ -334,9 +351,10 @@ namespace University_Management_System_2
             // pictureBox4
             // 
             this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
-            this.pictureBox4.Location = new System.Drawing.Point(35, 209);
+            this.pictureBox4.Location = new System.Drawing.Point(47, 257);
+            this.pictureBox4.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox4.Size = new System.Drawing.Size(75, 60);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox4.TabIndex = 42;
             this.pictureBox4.TabStop = false;
@@ -344,9 +362,10 @@ namespace University_Management_System_2
             // pictureBox3
             // 
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(35, 151);
+            this.pictureBox3.Location = new System.Drawing.Point(47, 186);
+            this.pictureBox3.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox3.Size = new System.Drawing.Size(75, 60);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox3.TabIndex = 41;
             this.pictureBox3.TabStop = false;
@@ -359,9 +378,10 @@ namespace University_Management_System_2
             // pictureBox2
             // 
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(35, 93);
+            this.pictureBox2.Location = new System.Drawing.Point(47, 114);
+            this.pictureBox2.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(56, 49);
+            this.pictureBox2.Size = new System.Drawing.Size(75, 60);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 40;
             this.pictureBox2.TabStop = false;
@@ -369,9 +389,10 @@ namespace University_Management_System_2
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(72, 14);
+            this.pictureBox1.Location = new System.Drawing.Point(96, 17);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(78, 51);
+            this.pictureBox1.Size = new System.Drawing.Size(104, 63);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 39;
             this.pictureBox1.TabStop = false;
@@ -379,9 +400,10 @@ namespace University_Management_System_2
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.SystemColors.Control;
-            this.panel1.Location = new System.Drawing.Point(211, -2);
+            this.panel1.Location = new System.Drawing.Point(281, -2);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(7, 657);
+            this.panel1.Size = new System.Drawing.Size(9, 809);
             this.panel1.TabIndex = 38;
             // 
             // Camp_DateDt
@@ -390,12 +412,13 @@ namespace University_Management_System_2
             this.Camp_DateDt.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(236)))), ((int)(((byte)(236)))));
             this.Camp_DateDt.Format = System.Windows.Forms.DateTimePickerFormat.Long;
             this.Camp_DateDt.HoverState.Parent = this.Camp_DateDt;
-            this.Camp_DateDt.Location = new System.Drawing.Point(715, 151);
+            this.Camp_DateDt.Location = new System.Drawing.Point(953, 186);
+            this.Camp_DateDt.Margin = new System.Windows.Forms.Padding(4);
             this.Camp_DateDt.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.Camp_DateDt.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.Camp_DateDt.Name = "Camp_DateDt";
             this.Camp_DateDt.ShadowDecoration.Parent = this.Camp_DateDt;
-            this.Camp_DateDt.Size = new System.Drawing.Size(177, 27);
+            this.Camp_DateDt.Size = new System.Drawing.Size(236, 33);
             this.Camp_DateDt.TabIndex = 121;
             this.Camp_DateDt.Value = new System.DateTime(2022, 1, 9, 19, 31, 52, 936);
             // 
@@ -404,9 +427,10 @@ namespace University_Management_System_2
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label14.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(210)))), ((int)(((byte)(211)))));
-            this.label14.Location = new System.Drawing.Point(710, 127);
+            this.label14.Location = new System.Drawing.Point(947, 156);
+            this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(87, 21);
+            this.label14.Size = new System.Drawing.Size(111, 26);
             this.label14.TabIndex = 120;
             this.label14.Text = "Join Date";
             // 
@@ -415,18 +439,20 @@ namespace University_Management_System_2
             this.label15.AutoSize = true;
             this.label15.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label15.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(210)))), ((int)(((byte)(211)))));
-            this.label15.Location = new System.Drawing.Point(419, 127);
+            this.label15.Location = new System.Drawing.Point(559, 156);
+            this.label15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(42, 21);
+            this.label15.Size = new System.Drawing.Size(53, 26);
             this.label15.TabIndex = 57;
             this.label15.Text = "City";
             // 
             // Camp_CityTb
             // 
             this.Camp_CityTb.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Camp_CityTb.Location = new System.Drawing.Point(423, 151);
+            this.Camp_CityTb.Location = new System.Drawing.Point(564, 186);
+            this.Camp_CityTb.Margin = new System.Windows.Forms.Padding(4);
             this.Camp_CityTb.Name = "Camp_CityTb";
-            this.Camp_CityTb.Size = new System.Drawing.Size(113, 27);
+            this.Camp_CityTb.Size = new System.Drawing.Size(149, 32);
             this.Camp_CityTb.TabIndex = 69;
             // 
             // LogOut_Lbl
@@ -434,9 +460,10 @@ namespace University_Management_System_2
             this.LogOut_Lbl.AutoSize = true;
             this.LogOut_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOut_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.LogOut_Lbl.Location = new System.Drawing.Point(100, 608);
+            this.LogOut_Lbl.Location = new System.Drawing.Point(133, 748);
+            this.LogOut_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.LogOut_Lbl.Name = "LogOut_Lbl";
-            this.LogOut_Lbl.Size = new System.Drawing.Size(66, 21);
+            this.LogOut_Lbl.Size = new System.Drawing.Size(82, 26);
             this.LogOut_Lbl.TabIndex = 129;
             this.LogOut_Lbl.Text = "Logout";
             this.LogOut_Lbl.Click += new System.EventHandler(this.LogOut_Lbl_Click);
@@ -445,9 +472,10 @@ namespace University_Management_System_2
             // 
             this.Camp_Lbl.AutoSize = true;
             this.Camp_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Camp_Lbl.Location = new System.Drawing.Point(99, 546);
+            this.Camp_Lbl.Location = new System.Drawing.Point(132, 672);
+            this.Camp_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Camp_Lbl.Name = "Camp_Lbl";
-            this.Camp_Lbl.Size = new System.Drawing.Size(75, 21);
+            this.Camp_Lbl.Size = new System.Drawing.Size(94, 26);
             this.Camp_Lbl.TabIndex = 128;
             this.Camp_Lbl.Text = "Campus";
             // 
@@ -456,9 +484,10 @@ namespace University_Management_System_2
             this.Sal_Lbl.AutoSize = true;
             this.Sal_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Sal_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Sal_Lbl.Location = new System.Drawing.Point(101, 480);
+            this.Sal_Lbl.Location = new System.Drawing.Point(135, 591);
+            this.Sal_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Sal_Lbl.Name = "Sal_Lbl";
-            this.Sal_Lbl.Size = new System.Drawing.Size(60, 21);
+            this.Sal_Lbl.Size = new System.Drawing.Size(77, 26);
             this.Sal_Lbl.TabIndex = 127;
             this.Sal_Lbl.Text = "Salary";
             this.Sal_Lbl.Click += new System.EventHandler(this.Sal_Lbl_Click);
@@ -468,9 +497,10 @@ namespace University_Management_System_2
             this.FeeLbl.AutoSize = true;
             this.FeeLbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.FeeLbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.FeeLbl.Location = new System.Drawing.Point(101, 418);
+            this.FeeLbl.Location = new System.Drawing.Point(135, 514);
+            this.FeeLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.FeeLbl.Name = "FeeLbl";
-            this.FeeLbl.Size = new System.Drawing.Size(47, 21);
+            this.FeeLbl.Size = new System.Drawing.Size(60, 26);
             this.FeeLbl.TabIndex = 126;
             this.FeeLbl.Text = "Fees";
             this.FeeLbl.Click += new System.EventHandler(this.FeeLbl_Click);
@@ -480,9 +510,10 @@ namespace University_Management_System_2
             this.Course_Lbl.AutoSize = true;
             this.Course_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Course_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Course_Lbl.Location = new System.Drawing.Point(98, 356);
+            this.Course_Lbl.Location = new System.Drawing.Point(131, 438);
+            this.Course_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Course_Lbl.Name = "Course_Lbl";
-            this.Course_Lbl.Size = new System.Drawing.Size(74, 21);
+            this.Course_Lbl.Size = new System.Drawing.Size(93, 26);
             this.Course_Lbl.TabIndex = 125;
             this.Course_Lbl.Text = "Courses";
             this.Course_Lbl.Click += new System.EventHandler(this.Course_Lbl_Click);
@@ -492,9 +523,10 @@ namespace University_Management_System_2
             this.Fac_Lbl.AutoSize = true;
             this.Fac_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Fac_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Fac_Lbl.Location = new System.Drawing.Point(98, 297);
+            this.Fac_Lbl.Location = new System.Drawing.Point(131, 366);
+            this.Fac_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Fac_Lbl.Name = "Fac_Lbl";
-            this.Fac_Lbl.Size = new System.Drawing.Size(70, 21);
+            this.Fac_Lbl.Size = new System.Drawing.Size(89, 26);
             this.Fac_Lbl.TabIndex = 124;
             this.Fac_Lbl.Text = "Faculty";
             this.Fac_Lbl.Click += new System.EventHandler(this.Fac_Lbl_Click);
@@ -504,9 +536,10 @@ namespace University_Management_System_2
             this.Dept_Lbl.AutoSize = true;
             this.Dept_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Dept_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Dept_Lbl.Location = new System.Drawing.Point(98, 237);
+            this.Dept_Lbl.Location = new System.Drawing.Point(131, 292);
+            this.Dept_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Dept_Lbl.Name = "Dept_Lbl";
-            this.Dept_Lbl.Size = new System.Drawing.Size(105, 21);
+            this.Dept_Lbl.Size = new System.Drawing.Size(135, 26);
             this.Dept_Lbl.TabIndex = 130;
             this.Dept_Lbl.Text = "Department";
             this.Dept_Lbl.Click += new System.EventHandler(this.Dept_Lbl_Click);
@@ -516,9 +549,10 @@ namespace University_Management_System_2
             this.Student_Lbl.AutoSize = true;
             this.Student_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Student_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Student_Lbl.Location = new System.Drawing.Point(98, 179);
+            this.Student_Lbl.Location = new System.Drawing.Point(131, 220);
+            this.Student_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Student_Lbl.Name = "Student_Lbl";
-            this.Student_Lbl.Size = new System.Drawing.Size(71, 21);
+            this.Student_Lbl.Size = new System.Drawing.Size(91, 26);
             this.Student_Lbl.TabIndex = 123;
             this.Student_Lbl.Text = "Student";
             this.Student_Lbl.Click += new System.EventHandler(this.Student_Lbl_Click);
@@ -528,9 +562,10 @@ namespace University_Management_System_2
             this.Home_Lbl.AutoSize = true;
             this.Home_Lbl.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Home_Lbl.Font = new System.Drawing.Font("Elephant", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Home_Lbl.Location = new System.Drawing.Point(98, 121);
+            this.Home_Lbl.Location = new System.Drawing.Point(131, 149);
+            this.Home_Lbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Home_Lbl.Name = "Home_Lbl";
-            this.Home_Lbl.Size = new System.Drawing.Size(58, 21);
+            this.Home_Lbl.Size = new System.Drawing.Size(73, 26);
             this.Home_Lbl.TabIndex = 122;
             this.Home_Lbl.Text = "Home";
             this.Home_Lbl.Click += new System.EventHandler(this.Home_Lbl_Click);
@@ -538,9 +573,10 @@ namespace University_Management_System_2
             // panel4
             // 
             this.panel4.BackColor = System.Drawing.SystemColors.Control;
-            this.panel4.Location = new System.Drawing.Point(104, 567);
+            this.panel4.Location = new System.Drawing.Point(139, 698);
+            this.panel4.Margin = new System.Windows.Forms.Padding(4);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(67, 3);
+            this.panel4.Size = new System.Drawing.Size(89, 4);
             this.panel4.TabIndex = 131;
             // 
             // Camp_DGV
@@ -571,11 +607,13 @@ namespace University_Management_System_2
             this.Camp_DGV.DefaultCellStyle = dataGridViewCellStyle3;
             this.Camp_DGV.EnableHeadersVisualStyles = false;
             this.Camp_DGV.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.Camp_DGV.Location = new System.Drawing.Point(257, 297);
+            this.Camp_DGV.Location = new System.Drawing.Point(343, 366);
+            this.Camp_DGV.Margin = new System.Windows.Forms.Padding(4);
             this.Camp_DGV.Name = "Camp_DGV";
             this.Camp_DGV.RowHeadersVisible = false;
+            this.Camp_DGV.RowHeadersWidth = 51;
             this.Camp_DGV.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.Camp_DGV.Size = new System.Drawing.Size(781, 333);
+            this.Camp_DGV.Size = new System.Drawing.Size(1041, 410);
             this.Camp_DGV.TabIndex = 132;
             this.Camp_DGV.Theme = Guna.UI2.WinForms.Enums.DataGridViewPresetThemes.Default;
             this.Camp_DGV.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
@@ -613,10 +651,11 @@ namespace University_Management_System_2
             this.MinimizeBtn.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(255)))), ((int)(((byte)(245)))));
             this.MinimizeBtn.HoverState.ForeColor = System.Drawing.Color.DarkSlateGray;
             this.MinimizeBtn.HoverState.Parent = this.MinimizeBtn;
-            this.MinimizeBtn.Location = new System.Drawing.Point(992, 12);
+            this.MinimizeBtn.Location = new System.Drawing.Point(1323, 15);
+            this.MinimizeBtn.Margin = new System.Windows.Forms.Padding(4);
             this.MinimizeBtn.Name = "MinimizeBtn";
             this.MinimizeBtn.ShadowDecoration.Parent = this.MinimizeBtn;
-            this.MinimizeBtn.Size = new System.Drawing.Size(30, 30);
+            this.MinimizeBtn.Size = new System.Drawing.Size(40, 37);
             this.MinimizeBtn.TabIndex = 133;
             this.MinimizeBtn.Text = "--";
             this.MinimizeBtn.Click += new System.EventHandler(this.MinimizeBtn_Click);
@@ -633,10 +672,11 @@ namespace University_Management_System_2
             this.CloseBtn.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(126)))), ((int)(((byte)(255)))), ((int)(((byte)(245)))));
             this.CloseBtn.HoverState.ForeColor = System.Drawing.Color.DarkSlateGray;
             this.CloseBtn.HoverState.Parent = this.CloseBtn;
-            this.CloseBtn.Location = new System.Drawing.Point(1028, 12);
+            this.CloseBtn.Location = new System.Drawing.Point(1371, 15);
+            this.CloseBtn.Margin = new System.Windows.Forms.Padding(4);
             this.CloseBtn.Name = "CloseBtn";
             this.CloseBtn.ShadowDecoration.Parent = this.CloseBtn;
-            this.CloseBtn.Size = new System.Drawing.Size(30, 30);
+            this.CloseBtn.Size = new System.Drawing.Size(40, 37);
             this.CloseBtn.TabIndex = 134;
             this.CloseBtn.Text = "X";
             this.CloseBtn.Click += new System.EventHandler(this.CloseBtn_Click);
@@ -647,10 +687,10 @@ namespace University_Management_System_2
             // 
             // Campus
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1070, 652);
+            this.ClientSize = new System.Drawing.Size(1427, 802);
             this.Controls.Add(this.MinimizeBtn);
             this.Controls.Add(this.CloseBtn);
             this.Controls.Add(this.Camp_DGV);
@@ -693,6 +733,7 @@ namespace University_Management_System_2
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Campus";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Campus";
